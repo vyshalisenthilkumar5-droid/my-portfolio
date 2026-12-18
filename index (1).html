@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A student developer portfolio">
+  <title>My Portfolio</title>
+  <style>
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #eaf0ff;
+      background: #0b1020;
+    }
+    header {
+      padding: 22px 7%;
+      background: #111a33;
+      border-bottom: 1px solid #263454;
+    }
+    nav {
+      max-width: 1000px;
+      margin: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .brand { margin: 0; font-size: 1.25rem; color: #8db4ff; }
+    nav a {
+      color: #eaf0ff;
+      text-decoration: none;
+      margin-left: 18px;
+      font-weight: 600;
+    }
+    nav a:hover { color: #8db4ff; }
+    main { width: min(1000px, 86%); margin: 48px auto; }
+    .hero {
+      padding: 42px;
+      background: linear-gradient(135deg, #18284c, #111a33);
+      border: 1px solid #2b416d;
+      border-radius: 22px;
+    }
+    .eyebrow {
+      color: #8db4ff;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      font-size: .82rem;
+      font-weight: bold;
+    }
+    h1 { font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.15; margin: 10px 0; }
+    h2 { font-size: 1.8rem; margin-top: 0; }
+    .intro { max-width: 680px; color: #c4cee4; font-size: 1.08rem; }
+    section { margin: 34px 0; }
+    .card {
+      padding: 25px;
+      background: #141f3b;
+      border: 1px solid #2b416d;
+      border-radius: 16px;
+    }
+    .card h3 { margin-top: 0; color: #a9c6ff; }
+    .tag {
+      display: inline-block;
+      margin: 5px 6px 0 0;
+      padding: 5px 11px;
+      border-radius: 20px;
+      background: #24385f;
+      color: #dce8ff;
+      font-size: .85rem;
+    }
+    footer {
+      text-align: center;
+      padding: 24px 7%;
+      color: #aab6cf;
+      border-top: 1px solid #263454;
+    }
+    a:focus-visible { outline: 3px solid #8db4ff; outline-offset: 4px; }
+    @media (max-width: 600px) {
+      header { padding: 18px 6%; }
+      nav { align-items: flex-start; flex-direction: column; }
+      nav a { margin: 0 14px 0 0; }
+      main { width: 90%; margin: 28px auto; }
+      .hero { padding: 25px 20px; }
+      section { margin: 26px 0; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main navigation">
+      <p class="brand">My Portfolio</p>
+      <div>
+        <a href="#about">About</a>
+        <a href="#projects">Project</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="about">
+      <p class="eyebrow">Hello and welcome</p>
+      <h1>Hi, I'm a Student Developer.</h1>
+      <p class="intro">
+        I am an IT student who enjoys learning new technologies and building
+        useful digital projects. I am developing my skills in web development
+        and problem-solving through hands-on practice.
+      </p>
+    </section>
+
+    <section id="projects">
+      <h2>My Project</h2>
+      <article class="card">
+        <h3>Responsive Portfolio Website</h3>
+        <p>
+          A simple personal portfolio website built with HTML and CSS.
+          It introduces the developer and displays a project in a clean
+          layout that adapts to mobile phones and desktop screens.
+        </p>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">Responsive Design</span>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>Thank you for visiting my portfolio.</p>
+  </footer>
+</body>
+</html>
